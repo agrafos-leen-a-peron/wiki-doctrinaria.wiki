@@ -3,7 +3,7 @@ Peron, que tenia un [[interes notable en la filosofia|Peron-y-la-filosofia]], de
 
 Durante la sesion de clausura del Congreso Peron pronuncio un discurso cuyo texto fue publicado luego en forma de [libro con el titulo "La comunidad organizada"](https://web.archive.org/web/20190709150949/http://jdperon.gov.ar/institucional/cuadernos/Cuadernillo6.pdf) a partir del cual hemos creado una [version simplificada](https://github.com/agrafos-leen-a-peron/comunidad-organizada).
 
-En la misma tonica que dicha version simplificada, ofrecemos a continuacion una version re-formulada en un lenguaje simple y llano, pero en este caso en formto hiper-textual.
+En la misma tonica de dicha version simplificada ofrecemos a continuacion una version, re-formulada en un lenguaje simple y llano, en formato hiper-textual.
 
 ## 01 - El hombre y la sociedad se enfrentan con la mas profunda crisis de valores que registra su evolucion
 
