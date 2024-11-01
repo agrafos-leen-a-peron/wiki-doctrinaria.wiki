@@ -48,3 +48,10 @@ sindical, a la información deportiva, turfística y policial.
 
 A pesar de circular la versión decensura en las páginas de Democracia hacia los enemigos de Eva Perón fue desmentida años atrás por el propio Valentín Thiebaut.
 Y fue justamente en dicho diario donde la primera dama se presentaría en sociedad no sólo en su rol protocolar sino con la impronta de un actor político que busca en las páginas de un periódico influencia y dejar asentada para la posteridad su pensamiento en consonancia con la obra de su esposo. 
+
+Tomado de:
+
+Vázquez, Pablo (2010). 
+Escribe Eva Perón. Sus artículos en el Diario  Democracia. 
+VI Jornadas de Sociología de la UNLP. Universidad Nacional de La Plata. Facultad de Humanidades y Ciencias de la Educación.
+Departamento de Sociología, La Plata
