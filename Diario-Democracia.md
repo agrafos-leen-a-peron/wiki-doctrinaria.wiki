@@ -7,6 +7,8 @@ entre los chacareros de todo el país) y el ingeniero agrónomo, Mauricio Birabe
 Agricultura, en caso de que Perón ganara las elecciones. Entonces eran conocidos como los “georgistas argentinos” puesto que seguían las líneas de Henry George en materia agraria. 
 > Ambos fueron reunidos por el mayor Fernando Astrada que se desempeñaba en la secretaría de Trabajo y Previsión y en la subcomisión de colonización del Consejo Nacional de Posguerra y entre los tres (pero con mayor presencia de los dos primeros) le dieron forma al diario que necesitaba Perón: Democracia”.
 
+>> PELAZAS, Myriam, Democracia en los albores peronistas, presentado en las XIº Jornadas Interescuelas / Departamentos de Historia, Tucumán 19 al 22 septiembre de 2007, p. 2 – 3, publicado en http://historiapolitica.com/datos/biblioteca/pelazas.pdf
+
 Enmarcado en esa iniciativa se planteó como apoyo a la fórmula Perón – Quijano, con llegada a los sectores laboristas24 y con cierta 
 independencia de criterios con relación a las otras fuerzas que conformaron el apoyo al 
 proyecto peronista. Tras el triunfo de Perón, Democracia siguió apoyando el rumbo político 
